@@ -44,7 +44,21 @@ Supervised multi-agent orchestration for Pi
 <td width="50%" valign="top">
 
 **[pi-persona-mind](https://github.com/AeonDave/pi-persona-mind)** · TypeScript
-—
+Local memory for Pi and pi-persona
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[pi-skill-optimizer](https://github.com/AeonDave/pi-skill-optimizer)** · TypeScript
+Less repeated context for Pi: local skill routing, on-demand tools, and recoverable output reduction.
+
+</td>
+<td width="50%" valign="top">
+
+**[mp-quic-go](https://github.com/AeonDave/mp-quic-go)** · Go
+A production-ready Multipath QUIC implementation in pure Go
 
 </td>
 </tr>
